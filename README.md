@@ -1,2 +1,19 @@
-# StructSure-Building-Inspection-Perth-Australia-
-Professional Building &amp; Pest Inspection Services Across Australia.StructSure was founded by an Engineers Australia certified Civil Engineer with real hands-on experience in Perth's construction industry.
+# StructSure
+
+Welcome to StructSure.
+
+StructSure provides professional Building & Pest Inspection Services across Australia.
+
+## Our Services
+
+- Building Inspection
+- Pest Inspection
+- Pre-Purchase Building Inspection
+- Dilapidation Reports
+- New Home Inspections
+- Handover Inspections
+
+Learn more:
+https://structsure.com.au/
+
+Thank you for visiting.
